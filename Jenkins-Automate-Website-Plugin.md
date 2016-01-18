@@ -1,2 +1,2 @@
 
-Refer to the [usage information.](https://github.com/automate-website/jenkins-plugin/wiki/Plugin-Usage)
+Refer to the [plugin-usage.](https://github.com/automate-website/jenkins-plugin/wiki/Plugin-Usage) for application and usage information.
