@@ -15,9 +15,11 @@
 ## Project Execution
 After triggering of the project execution you should be able to find **Automate Website Execution** information inside the build log:
 
-`[INFO]: Creating jobs for selected scenarios [55ff42ce60b25f87c0fa706e] ...
+```
+[INFO]: Creating jobs for selected scenarios [55ff42ce60b25f87c0fa706e] ...
 [INFO]: Checking job statuses ...
 [INFO]: Jobs execution completed.
 [INFO]: Wikipedia – Main Page job execution succeeded (https://automate.website/app/job/569d6cf3409eb073b70885ad).
 Build step 'Automate Website Execution' changed build result to SUCCESS
-Finished: SUCCESS`
+Finished: SUCCESS
+```
