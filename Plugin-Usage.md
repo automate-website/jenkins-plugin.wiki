@@ -14,6 +14,7 @@
 
 ## Project Execution
 After triggering of the project execution you should be able to find **Automate Website Execution** information inside the build log:
+
 `[INFO]: Creating jobs for selected scenarios [55ff42ce60b25f87c0fa706e] ...
 [INFO]: Checking job statuses ...
 [INFO]: Jobs execution completed.
