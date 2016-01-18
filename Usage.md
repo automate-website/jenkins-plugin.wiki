@@ -12,7 +12,7 @@
 1. Select desired scenario
 1. Save project configuration
 
-## Project Execution
+## Project Build Execution
 After triggering of the project execution you should be able to find **Automate Website Execution** information inside the build log:
 
 ```
