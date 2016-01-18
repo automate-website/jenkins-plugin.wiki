@@ -6,7 +6,7 @@
 5. Save Jenkins global configuration
 
 ## Project Configuration
-1. Create or open existing project configuration (/job/<job name>/configure)
+1. Create or open existing project configuration (/job/\<job name\>/configure)
 2. Add **Automate Website Execution** build step
 3. Select desired project
 4. Select desired scenario
@@ -16,10 +16,10 @@
 After triggering of the project execution you should be able to find **Automate Website Execution** information inside the build log:
 
 ```
-[INFO]: Creating jobs for selected scenarios [<scenario id>] ...
+[INFO]: Creating jobs for selected scenarios [\<scenario id\>] ...
 [INFO]: Checking job statuses ...
 [INFO]: Jobs execution completed.
-[INFO]: Wikipedia – Main Page job execution succeeded (https://automate.website/app/job/<scenario id>).
+[INFO]: Wikipedia – Main Page job execution succeeded (https://automate.website/app/job/\<scenario id\>).
 Build step 'Automate Website Execution' changed build result to SUCCESS
 Finished: SUCCESS
 ```
