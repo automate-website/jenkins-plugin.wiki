@@ -19,7 +19,7 @@ After triggering of the project execution you should be able to find **Automate 
 [INFO]: Creating jobs for selected scenarios [<scenario id>] ...
 [INFO]: Checking job statuses ...
 [INFO]: Jobs execution completed.
-[INFO]: Wikipedia – Main Page job execution succeeded (https://automate.website/app/job/\<scenario id\>).
+[INFO]: Wikipedia – Main Page job execution succeeded (https://automate.website/app/job/<scenario id>).
 Build step 'Automate Website Execution' changed build result to SUCCESS
 Finished: SUCCESS
 ```
