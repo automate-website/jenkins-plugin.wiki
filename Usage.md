@@ -1,4 +1,4 @@
-## Global Plugin Configuration
+## Global Configuration
 1. Go to Jenkins global configuration page (_/configure_)
 1. Locate **Automate Website** configuration section
 1. Enter your account credentials
