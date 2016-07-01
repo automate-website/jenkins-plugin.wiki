@@ -15,7 +15,7 @@
 ## Build Environment Parameter Delegation
 Any available build environment parameter prefixed with _automate.website.context._ are forwarded to the job execution context, e.g. _automate.website.context.url_.
 
-Build environment parameters may be defined using parameterized build feature or defined statically inside the build configuration.
+Build environment parameters may be defined using parameterized build feature or statically inside the build configuration.
 
 ## Project Build Execution
 After triggering of the project execution you should be able to find **Automate Website Execution** information inside the build log:
