@@ -12,10 +12,13 @@
 1. Select desired scenario
 1. Save project configuration
 
-## Build Environment Parameter Delegation
-Any available build environment parameter prefixed with _automate.website.context._ are forwarded to the job execution context, e.g. _automate.website.context.url_.
+## Configuration Parameter Delegation
+### Scenario Execution Context
+Any available configuration parameters prefixed with _website.automate.context._ are forwarded to the job execution context, e.g. _website.automate.context.url_.
 
-Build environment parameters may be defined using parameterized build feature or statically inside the build configuration.
+### Plugin Execution Parameters
+_website.automate.executionTimeoutSec_: Time limit the execution may last in seconds. (_300_)
+_website.automate.jobStatusCheckIntervalSec_: Time interval between job status checks in seconds. (_30_)
 
 ## Project Build Execution
 After triggering of the project execution you should be able to find **Automate Website Execution** information inside the build log:
